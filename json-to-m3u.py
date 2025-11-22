@@ -5,7 +5,7 @@ import time
 # ✅ Input URLs at the top
 input_urls = [
     #"https://example.cpm/index.json", 
-    "https://raw.githubusercontent.com/himanshu-temp/m3u/refs/heads/main/z5.json",
+    "https://playify.pages.dev/Ziotv.json",
     #add as much as links you want
 ]
 
